@@ -1,0 +1,16 @@
+# Só entra no GitHub o que o site usa. Todo o resto fica fora.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/o-projeto.html
+!/privacidade.html
+!/favicon.svg
+!/css/
+!/js/
+!/assets/
+/assets/originais/
+/assets/arte-*.webp
+/assets/escuro-maquina.webp
+/assets/hero-notebook-*.webp
+/assets/logo-1600.webp

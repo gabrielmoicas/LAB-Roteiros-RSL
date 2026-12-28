@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab Roteiros RSL · Inscrições abertas</title>
+  <meta name="description" content="Laboratório gratuito de desenvolvimento de roteiros de curta-metragem de ficção em Rio do Sul (SC). 15 vagas, 4 encontros presenciais na Unidavi, para maiores de 18 anos.">
+  <meta name="robots" content="noindex"> <!-- PROVISÓRIO: tirar esta linha no lançamento -->
+  <meta name="theme-color" content="#000000">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Lab Roteiros RSL · Inscrições abertas">
+  <meta property="og:description" content="Laboratório gratuito de roteiros de curta-metragem de ficção em Rio do Sul. 15 vagas, 4 encontros presenciais na Unidavi.">
+  <meta property="og:image" content="assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="home">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topbar">
+    <nav class="topbar__in" aria-label="Principal">
+      <a href="index.html" aria-current="page">Início</a>
+      <a href="o-projeto.html">O projeto</a>
+      <a href="index.html#inscricao" class="topbar__cta">Inscreva-se</a>
+    </nav>
+  </header>
+
+  <div class="seal" id="seal" role="complementary" aria-label="Aviso de inscrições">
+    <a class="seal__link" href="index.html#inscricao" aria-label="Inscrições abertas, 15 vagas gratuitas: inscreva-se">
+      <svg class="seal__ring" viewBox="0 0 150 150" aria-hidden="true" focusable="false"><defs><path id="seal-c" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#seal-c">INSCRIÇÕES ABERTAS · 15 VAGAS GRATUITAS ·</textPath></text></svg>
+      <span class="seal__mid" aria-hidden="true">Inscreva-se<span class="seal__arrow">→</span></span>
+    </a>
+    <button class="seal__close" type="button" aria-label="Fechar aviso">×</button>
+  </div>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="wrap hero__in">
+        <img class="hero__logo" src="assets/logo-800.webp" srcset="assets/logo-400.webp 400w, assets/logo-800.webp 800w" sizes="(min-width: 900px) 360px, 62vw" alt="Lab Roteiros RSL" width="800" height="533" fetchpriority="high">
+        <h1 id="titulo" class="hero__title">Laboratório de desenvolvimento de roteiros de curta-metragem de ficção em Rio do Sul</h1>
+        <p class="hero__lead">Em quatro encontros, você escreve o seu curta, da ideia ao roteiro final, com orientação de roteiristas profissionais.</p>
+        <p class="facts"><b>Gratuito</b><span aria-hidden="true">·</span><b>15 vagas</b><span aria-hidden="true">·</span><b>4 encontros na Unidavi</b><span aria-hidden="true">·</span><b>A partir de 18 anos</b></p>
+        <div class="hero__cta">
+          <a class="btn" href="#inscricao">Fazer minha inscrição</a>
+          <a class="more" href="o-projeto.html">Como funciona o lab</a>
+        </div>
+        <p class="deadline">Inscrições até 28 de março</p>
+      </div>
+      <div class="hero__scene" aria-hidden="true"><img class="hero__machine" src="assets/hero-maquina-2000.webp" srcset="assets/hero-maquina-1000.webp 1000w, assets/hero-maquina-2000.webp 2000w" sizes="(max-width: 600px) 210vw, min(100vw, 1800px)" alt="" width="2000" height="1333" decoding="async" aria-hidden="true"></div>
+    </section>
+
+    <section class="section section--form neb" id="inscricao" aria-labelledby="t-insc">
+      <div class="wrap wrap--form">
+        <h2 class="title" id="t-insc">Ficha de inscrição</h2>
+        <p class="sub">Leva cerca de 3 minutos. A seleção considera a reserva de vagas, a ordem de inscrição e o seu texto sobre por que quer participar.</p>
+
+        <form class="form" id="form" novalidate>
+          <div class="progress" aria-hidden="true"><div class="progress__bar"></div></div>
+          <p class="progress__label" id="step-label" aria-live="polite">Etapa 1 de 4</p>
+
+          <!-- honeypot anti-spam -->
+          <div class="hp" aria-hidden="true">
+            <label for="site">Não preencha</label>
+            <input id="site" name="site" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <!-- ETAPA 1 -->
+          <fieldset class="step-panel" data-step="1">
+            <legend>Você pode participar?</legend>
+            <div class="field" data-field="mora">
+              <p class="field__q" id="q-mora">Você mora em Rio do Sul?</p>
+              <div class="choices seg" role="radiogroup" aria-labelledby="q-mora">
+                <label class="choice"><input type="radio" name="mora_rsl" value="sim" required> Sim</label>
+                <label class="choice"><input type="radio" name="mora_rsl" value="nao"> Não</label>
+              </div>
+              <p class="field__err" role="alert"></p>
+            </div>
+            <div class="field" data-field="idade">
+              <p class="field__q" id="q-idade">Você tem 18 anos ou mais?</p>
+              <div class="choices seg" role="radiogroup" aria-labelledby="q-idade">
+                <label class="choice"><input type="radio" name="maior_18" value="sim" required> Sim</label>
+                <label class="choice"><input type="radio" name="maior_18" value="nao"> Não</label>
+              </div>
+              <p class="field__err" role="alert"></p>
+            </div>
+            <div class="field" data-field="disp">
+              <p class="field__q" id="q-disp">Você consegue participar dos 4 encontros presenciais de 7 horas?</p>
+              <p class="field__hint">Datas: 10 e 24 de abril, 8 e 22 de maio de 2027 (sábados)</p>
+              <div class="choices seg" role="radiogroup" aria-labelledby="q-disp">
+                <label class="choice"><input type="radio" name="disponibilidade" value="sim" required> Sim</label>
+                <label class="choice"><input type="radio" name="disponibilidade" value="nao"> Não</label>
+              </div>
+              <p class="field__err" role="alert"></p>
+            </div>
+          </fieldset>
+
+          <!-- NÃO ELEGÍVEL -->
+          <div class="ineligible" id="ineligible" hidden tabindex="-1">
+            <h3>Desta vez, o lab não vai dar certo para você</h3>
+            <p>As vagas do laboratório são para quem mora em Rio do Sul, tem 18 anos ou mais e pode estar nos 4 encontros. Mas a <strong>masterclass</strong> e a <strong>leitura dramática</strong> são abertas a todo mundo e gratuitas.</p>
+            <div class="row">
+              <a class="btn btn--ghost" href="#aberto">Ver sessões abertas</a>
+              <button class="link" type="button" id="back-eligibility">Corrigir minhas respostas</button>
+            </div>
+          </div>
+
+          <!-- ETAPA 2 -->
+          <fieldset class="step-panel" data-step="2" hidden>
+            <legend>Seus dados</legend>
+            <div class="field">
+              <label for="nome">Nome completo</label>
+              <input id="nome" name="nome" type="text" autocomplete="name" required>
+              <p class="field__err" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="nome_social">Nome social <span class="opt">(opcional)</span></label>
+              <p class="field__hint" id="h-social">Como você prefere ser chamada ou chamado.</p>
+              <input id="nome_social" name="nome_social" type="text" aria-describedby="h-social">
+            </div>
+            <div class="field">
+              <label for="nascimento">Data de nascimento</label>
+              <p class="field__hint" id="h-nasc">Exemplo: 23/04/1995</p>
+              <input id="nascimento" name="nascimento" type="text" inputmode="numeric" autocomplete="bday" placeholder="DD/MM/AAAA" maxlength="10" aria-describedby="h-nasc" required>
+              <p class="field__err" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="email">E-mail</label>
+              <p class="field__hint" id="h-email">Enviamos a confirmação para cá.</p>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="h-email" required>
+              <p class="field__err" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="whatsapp">WhatsApp</label>
+              <p class="field__hint" id="h-wpp">Com DDD. Exemplo: (47) 99999-9999</p>
+              <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="h-wpp" required>
+              <p class="field__err" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="bairro">Bairro onde mora</label>
+              <input id="bairro" name="bairro" type="text" autocomplete="address-level3" required>
+              <p class="field__err" role="alert"></p>
+            </div>
+          </fieldset>
+
+          <!-- ETAPA 3 -->
+          <fieldset class="step-panel" data-step="3" hidden>
+            <legend>Reserva de vagas e acessibilidade</legend>
+            <p class="field__hint">As duas perguntas são opcionais. As respostas servem só para aplicar a reserva de vagas e preparar os recursos de acessibilidade.</p>
+            <div class="field">
+              <p class="field__q" id="q-reserva">Você se enquadra em algum grupo da reserva de vagas? <span class="opt">(opcional)</span></p>
+              <p class="field__hint">Pode marcar mais de um.</p>
+              <div class="choices tags" role="group" aria-labelledby="q-reserva">
+                <label class="choice"><input type="checkbox" name="reserva" value="Estudante da rede pública"> Estudante da rede pública</label>
+                <label class="choice"><input type="checkbox" name="reserva" value="Vulnerabilidade socioeconômica" data-sensitive> Pessoa em situação de vulnerabilidade socioeconômica</label>
+                <label class="choice"><input type="checkbox" name="reserva" value="Pessoa com deficiência" data-sensitive> Pessoa com deficiência</label>
+                <label class="choice"><input type="checkbox" name="reserva" value="Pessoa idosa (60+)"> Pessoa idosa (60 anos ou mais)</label>
+              </div>
+            </div>
+            <div class="field">
+              <p class="field__q" id="q-acess">Você precisa de algum recurso de acessibilidade? <span class="opt">(opcional)</span></p>
+              <div class="choices tags" role="group" aria-labelledby="q-acess">
+                <label class="choice"><input type="checkbox" name="acessibilidade" value="Intérprete de Libras" data-sensitive> Intérprete de Libras</label>
+                <label class="choice"><input type="checkbox" name="acessibilidade" value="Material com letra ampliada" data-sensitive> Material com letra ampliada</label>
+                <label class="choice"><input type="checkbox" name="acessibilidade" value="Acessibilidade física" data-sensitive> Acessibilidade física (mobilidade)</label>
+              </div>
+              <label for="acess_outro" class="sub">Outra necessidade <span class="opt">(opcional)</span></label>
+              <input id="acess_outro" name="acess_outro" type="text" data-sensitive>
+            </div>
+          </fieldset>
+
+          <!-- ETAPA 4 -->
+          <fieldset class="step-panel" data-step="4" hidden>
+            <legend>Para terminar</legend>
+            <div class="field">
+              <label for="motivacao">Por que você quer participar do lab?</label>
+              <p class="field__hint" id="h-motivacao">Conte em poucas linhas o que te traz até aqui: uma história que quer contar, o que espera aprender. Não precisa ser um texto formal. A equipe lê todos os textos.</p>
+              <textarea id="motivacao" name="motivacao" rows="6" maxlength="1500" aria-describedby="h-motivacao c-motivacao" required></textarea>
+              <p class="field__count" id="c-motivacao" aria-live="polite">0 de 1500 caracteres</p>
+              <p class="field__err" role="alert"></p>
+            </div>
+            <div class="field">
+              <p class="field__q" id="q-exp">Você já tem experiência com audiovisual? <span class="opt">(opcional)</span></p>
+              <div class="choices tags tags--one" role="radiogroup" aria-labelledby="q-exp">
+                <label class="choice"><input type="radio" name="experiencia" value="Nenhuma, quero começar"> Nenhuma, quero começar</label>
+                <label class="choice"><input type="radio" name="experiencia" value="Alguma (cursos, vídeos, curtas amadores)"> Alguma (cursos, vídeos, curtas amadores)</label>
+                <label class="choice"><input type="radio" name="experiencia" value="Já trabalho ou produzo na área"> Já trabalho ou produzo na área</label>
+              </div>
+            </div>
+            <div class="field">
+              <p class="field__q" id="q-origem">Como você soube do lab? <span class="opt">(opcional)</span></p>
+              <div class="choices tags tags--one" role="radiogroup" aria-labelledby="q-origem">
+                <label class="choice"><input type="radio" name="origem" value="Instagram"> Instagram</label>
+                <label class="choice"><input type="radio" name="origem" value="WhatsApp"> WhatsApp</label>
+                <label class="choice"><input type="radio" name="origem" value="Unidavi"> Unidavi</label>
+                <label class="choice"><input type="radio" name="origem" value="Escola"> Escola</label>
+                <label class="choice"><input type="radio" name="origem" value="Cartaz"> Cartaz</label>
+                <label class="choice"><input type="radio" name="origem" value="Indicação de alguém"> Indicação de alguém</label>
+                <label class="choice"><input type="radio" name="origem" value="Outro"> Outro</label>
+              </div>
+            </div>
+
+            <div class="review" id="review" aria-label="Confira seus dados"></div>
+
+            <div class="field">
+              <label class="consent">
+                <input type="checkbox" name="consentimento" id="consentimento" required><span class="sw" aria-hidden="true"></span>
+                <span>Li a <a href="privacidade.html" target="_blank" rel="noopener">política de privacidade</a> e autorizo o uso dos meus dados para a seleção, o contato e a prestação de contas do projeto à Fundação Cultural de Rio do Sul.</span>
+              </label>
+              <p class="field__err" role="alert"></p>
+            </div>
+            <div class="field" id="sensitive-wrap" hidden>
+              <label class="consent">
+                <input type="checkbox" name="consentimento_sensivel" id="consentimento_sensivel"><span class="sw" aria-hidden="true"></span>
+                <span>Autorizo o uso das informações sobre reserva de vagas e acessibilidade apenas para aplicar a reserva e providenciar os recursos de que preciso.</span>
+              </label>
+              <p class="field__err" role="alert"></p>
+            </div>
+          </fieldset>
+
+          <div class="form__nav" id="form-nav">
+            <button class="btn btn--ghost" type="button" id="prev" hidden>Voltar</button>
+            <button class="btn" type="button" id="next">Continuar</button>
+            <button class="btn" type="submit" id="submit" hidden>Enviar inscrição</button>
+          </div>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <!-- CONFIRMAÇÃO -->
+        <div class="done" id="done" hidden tabindex="-1">
+          <p class="tag">Inscrição recebida</p>
+          <h3>Pronto! Sua inscrição foi registrada.</h3>
+          <p class="done__proto">Protocolo <strong id="done-proto">—</strong></p>
+          <p id="done-time"></p>
+          <p>Enviamos uma cópia para o seu e-mail. O resultado sai em 2 de abril, por e-mail e WhatsApp.</p>
+          <p>Guarde o número do protocolo.</p>
+        </div>
+
+        <aside class="alt-channel">
+          <h3>Prefere se inscrever de outro jeito?</h3>
+          <p>Se tiver qualquer dificuldade com o formulário, a gente faz a inscrição com você por WhatsApp, telefone ou pessoalmente: <a href="mailto:roteiros.rsl@gmail.com">roteiros.rsl@gmail.com</a>.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <img class="footer__logo" src="assets/logo-400.webp" alt="Lab Roteiros RSL" width="400" height="267" loading="lazy">
+      <p>Contato: <a href="mailto:roteiros.rsl@gmail.com">roteiros.rsl@gmail.com</a> · Classificação indicativa: <span class="tbd">[a definir]</span> · <a href="privacidade.html">Política de privacidade</a></p>
+      <img class="footer__sponsors" src="assets/apoio-invertido.webp" alt="Patrocínio: Prêmio Nodgi Pellizzetti de Incentivo à Cultura e Sistema Municipal de Cultura de Rio do Sul. Realização: Fundação Cultural de Rio do Sul e Governo de Rio do Sul." width="1400" height="272" loading="lazy">
+    </div>
+  </footer>
+</body>
+</html>
