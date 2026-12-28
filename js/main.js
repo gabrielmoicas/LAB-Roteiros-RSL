@@ -2,7 +2,7 @@
 
 // URL do Google Apps Script publicado como app da web (ver apps-script/LEIA-ME.md).
 // Enquanto estiver vazia, o formulário funciona em MODO DE TESTE e não envia nada.
-const ENDPOINT = '';
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbybEnvuNVh5Cm4m9cQ_I8JhzN4--siGtmpG9zLENDCtoKNAvNZx4a_Qb8ChD2WnCtnF/exec';
 
 document.documentElement.classList.remove('no-js');
 
